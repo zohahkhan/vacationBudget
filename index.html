@@ -1,0 +1,31 @@
+<!DOCTYPE html> 
+<html lang = "en">
+<head>
+	<meta charset = "UTF-8">
+	<meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+	<title>Micro-Vacation Budget Calculator</title>
+	<link rel = "stylesheet" href = "style.css">
+</head>
+
+<body> 
+	<h1>Micro-Vacation Budget Calculator</h1>
+	<form id = "vacation" novalidate>
+		<label>Enter your monthly income in dollars: <input id = "income" type = "number" step = "1" min = "0" required></label>
+		<label>Fixed Costs for the month in dollars: <input id = "fixedCosts" type = "number" step = "1" min = "0" required></label>
+		<label>Flexible Costs for the month in dollars: <input id = "flexibleCosts" type = "number" step = "1" min = "0" required></label>
+		
+		<label>Would you like to put any percentage of the money in savings: <input id = "savings" type = "number" step = "0.01" min = "0" max = "100" required></label>
+		<label>What is your trip length in days:<input id = "days" type = "number" step = "1" min = "0" max = "10" required></label>
+		
+		<button type = "submit">Calculate</button>
+	</form>
+	
+	<section id = "result" hidden>
+		<p>Trip Pot: <strong id = "tripPot">$0.00</strong></p>
+		<p>Daily Allowance: <strong id = "allowance">$0.00</strong></p>
+	</section>
+	
+	<script src="script.js"></script>
+</body>
+</html>
+	

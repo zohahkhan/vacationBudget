@@ -1,0 +1,43 @@
+/*given code*/
+/* minimalist look */
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 500px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+  line-height: 1.5;
+}
+
+label { display: block; margin: .9rem 0 .25rem; }
+
+input,
+button {
+  font: inherit;
+  padding: .45rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+#result {
+  margin-top: 2rem;
+  background: #f3f6ff;
+  padding: 1.2rem;
+  border-radius: 8px;
+}
+
+.badge {
+  margin-top: .6rem;
+  font-weight: 700;
+  padding: .4rem .6rem;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.pass { background:#d4f4d7; color:#086108; }
+.warn { background:#fff3cd; color:#664d03; }
+.fail { background:#f8d7da; color:#842029; }
